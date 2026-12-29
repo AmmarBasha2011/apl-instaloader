@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة instaloader للغة APL
 
 إنستجرام. كلمات عربية للغة APL تلف حزمة Python الحقيقية `instaloader`.
